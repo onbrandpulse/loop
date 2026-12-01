@@ -49,12 +49,12 @@ const FABRICS = {
 /* ---------- Photos of finished product types ----------
    Used in "Transform" to show what each idea looks like. */
 const PRODUCT_PHOTOS = {
-  tote:      unsplash("photo-1731834880898-00fccc78e5ba"),
+  tote:      unsplash("photo-1617636521236-db69104aa220"),
   sleeve:    unsplash("photo-1461631387793-e0518e286a61"),
   pouch:     unsplash("photo-1765384313799-38849bb19d7a"),
   skirt:     unsplash("photo-1743356914615-66062f1850e6"),
   shorts:    unsplash("photo-1585145197082-dba095ba01ab"),
-  top:       unsplash("photo-1790539459929-4b40e8b3f694"),
+  top:       unsplash("photo-1588186941286-724357304676"),
   scrunchie: unsplash("photo-1788079961873-e1663ddf5ec0"),
   cushion:   unsplash("photo-1575277340599-43db25b63b6f"),
   apron:     unsplash("photo-1786114389229-9f74a1985e01"),
@@ -113,7 +113,7 @@ const PIECES = [
     product: "jacket",
     fabric: "flannel",
     original: { type: "shirt", description: "Three flannel shirts from different owners" },
-    photos: { before: "", after: unsplash("photo-1763909131423-7a5e3301859f") },
+    photos: { before: "", after: unsplash("photo-1759852909538-57985f691821") },
     owners: [
       { name: "Inês", place: "Coimbra", years: "2016 – 2025",
         story: "It was my study-afternoons shirt. It smelled of coffee and library." },
@@ -131,7 +131,7 @@ const PIECES = [
     product: "pouch",
     fabric: "linen",
     original: { type: "shirt", description: "Holiday linen shirt" },
-    photos: { before: "", after: unsplash("photo-1709303014108-5d988f63864f") },
+    photos: { before: "", after: unsplash("photo-1647426112650-6c96ce7ab5f0") },
     owners: [
       { name: "Samuel", place: "Faro", years: "2021 – 2026",
         story: "I bought it for my best friend's wedding on the beach. I danced so much the shoulder seam ripped. Totally worth it." },
@@ -241,6 +241,6 @@ const POINTS = [
 /* ---------- Photo credits (Unsplash) ---------- */
 const PHOTO_CREDITS = [
   "uyk", "mnzoutfits", "smokthebikini", "allthestories", "seitamaaphotography", "enginakyurt",
-  "simplicity", "leecampbell", "alexandermassph", "ricdeoliveira", "brett_jordan", "yanlo", "stadinstudio", "karliszalans",
+  "bryandijkh", "leecampbell", "ycbrphotography", "yellowcactus", "brett_jordan", "yanlo", "laurachouette", "karliszalans",
   "awesomesauce_creative", "tommaomaoer", "lacrafter", "adamhornyak",
 ];
