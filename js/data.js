@@ -83,7 +83,7 @@ const PIECES = [
     product: "tote",
     fabric: "denim",
     original: { type: "jeans", description: "Levi's 501 jeans from 1998" },
-    photos: { before: "", after: "" },
+    photos: { before: "assets/photos/LP-001-before.jpg", after: "assets/photos/LP-001-after.jpg" },
     owners: [
       { name: "Marta", place: "Porto", years: "1998 – 2014",
         story: "I bought them with my first paycheck. I wore them to every concert that summer and to my first job interview, even though my mum said you don't go to the office in jeans." },
@@ -99,7 +99,7 @@ const PIECES = [
     product: "sleeve",
     fabric: "wool",
     original: { type: "sweater", description: "Hand-knitted wool sweater" },
-    photos: { before: "", after: "" },
+    photos: { before: "", after: "assets/photos/LP-002-after.jpg" },
     owners: [
       { name: "Rosa", place: "Braga", years: "1985 – 2026",
         story: "I knitted it one winter for my husband, with wool I bought at the fair. He's gone now, but I like to think it will keep something important warm for someone young." },
@@ -113,7 +113,7 @@ const PIECES = [
     product: "jacket",
     fabric: "flannel",
     original: { type: "shirt", description: "Three flannel shirts from different owners" },
-    photos: { before: "", after: unsplash("photo-1759852909538-57985f691821") },
+    photos: { before: "assets/photos/LP-003-before.jpg", after: "assets/photos/LP-003-after.jpg" },
     owners: [
       { name: "Inês", place: "Coimbra", years: "2016 – 2025",
         story: "It was my study-afternoons shirt. It smelled of coffee and library." },
@@ -131,7 +131,7 @@ const PIECES = [
     product: "pouch",
     fabric: "linen",
     original: { type: "shirt", description: "Holiday linen shirt" },
-    photos: { before: "", after: unsplash("photo-1647426112650-6c96ce7ab5f0") },
+    photos: { before: "assets/photos/LP-004-before.jpg", after: "assets/photos/LP-004-after.jpg" },
     owners: [
       { name: "Samuel", place: "Faro", years: "2021 – 2026",
         story: "I bought it for my best friend's wedding on the beach. I danced so much the shoulder seam ripped. Totally worth it." },
@@ -241,6 +241,6 @@ const POINTS = [
 /* ---------- Photo credits (Unsplash) ---------- */
 const PHOTO_CREDITS = [
   "uyk", "mnzoutfits", "smokthebikini", "allthestories", "seitamaaphotography", "enginakyurt",
-  "bryandijkh", "leecampbell", "ycbrphotography", "yellowcactus", "brett_jordan", "yanlo", "laurachouette", "karliszalans",
+  "bryandijkh", "leecampbell", "brett_jordan", "yanlo", "laurachouette", "karliszalans",
   "awesomesauce_creative", "tommaomaoer", "lacrafter", "adamhornyak",
 ];

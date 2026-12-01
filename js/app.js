@@ -236,7 +236,7 @@
           ${ICON.heart} ${inWardrobe ? "In your LOOP wardrobe" : "Add to my LOOP wardrobe"}
         </button>`}
         <button class="btn btn-outline btn-block" data-action="share" data-title="${esc(p.name)}">${ICON.share} Share its story</button>
-        ${draft ? demoNote("This is how your garment's Memory Passport will look when it's ready. Stories are only published with the donor's permission.") : demoNote(`Demo piece: example story and Unsplash photos for the LOOP prototype. <a href="#/how-we-calculate">Photo credits</a>`)}
+        ${draft ? demoNote("This is how your garment's Memory Passport will look when it's ready. Stories are only published with the donor's permission.") : demoNote(`Demo piece: example story for the LOOP prototype. <a href="#/how-we-calculate">Photo credits</a>`)}
       </section>`;
   }
 
