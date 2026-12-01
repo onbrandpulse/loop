@@ -1,6 +1,6 @@
 /* LOOP · service worker: caches the app so it opens fast and offline.
    Change VERSION every time you publish changes so phones update. */
-const VERSION = "loop-v2";
+const VERSION = "loop-v3";
 const ARCHIVOS = [
   "./",
   "index.html",
